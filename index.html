@@ -76,6 +76,15 @@
   .contact p{max-width:34rem;margin:0 auto 1.8rem}
   .contact .ctas{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-bottom:2.5rem}
   .contact .btn-line{border-color:var(--sand);color:var(--sand)}
+  .map{display:grid;grid-template-columns:1.6fr 1fr;gap:0;border-radius:20px;overflow:hidden;background:#fff;color:var(--ink);text-align:left;margin:0 auto 2.5rem;max-width:960px}
+  .map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+  .map-card{padding:1.8rem;display:flex;flex-direction:column;gap:.6rem;justify-content:center}
+  .map-card p{margin:0;max-width:none}
+  .map-name{font-family:"Cormorant Garamond",serif;font-size:1.8rem;font-weight:600;color:var(--cocoa)}
+  .stars span[aria-hidden]{color:#E8A317;letter-spacing:.1em}
+  .muted{color:var(--cocoa-2);font-size:.95rem}
+  .map-card .btn-line{border-color:var(--cocoa);color:var(--cocoa);align-self:flex-start;margin-top:.4rem}
+  @media (max-width:700px){.map{grid-template-columns:1fr}.map iframe{min-height:260px}}
   .info{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;justify-content:center;font-size:.95rem}
   .info a{color:var(--sand)}
   footer{background:var(--ink);color:#bfa894;text-align:center;font-size:.85rem;padding:1.4rem 0}
@@ -192,8 +201,17 @@
         <a class="btn btn-wa" data-wa="Hola Juana Chocolates, quisiera hacer un encargo personalizado." target="_blank" rel="noopener">Escribinos por WhatsApp</a>
         <a class="btn btn-line" href="https://canva.link/lbmlywplqueozwt" target="_blank" rel="noopener">Ver catálogo</a>
       </div>
+      <div class="map">
+        <iframe title="Ubicación de Juana Chocolate en Google Maps" src="https://www.google.com/maps?q=Juana+Chocolate,+Av.+Italia+209,+Tigre,+Buenos+Aires&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <div class="map-card">
+          <p class="map-name">Juana Chocolate</p>
+          <p class="stars"><strong>5.0</strong> <span aria-hidden="true">★★★★★</span> <span class="muted">(6 opiniones en Google)</span></p>
+          <p class="muted">Av. Italia 209, Tigre · a pasos de la estación Canal San Fernando</p>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Juana+Chocolate+Av.+Italia+209+Tigre" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
       <div class="info">
-        <span>📍 Italia 209, Tigre, Buenos Aires</span>
+        <span>📍 Av. Italia 209, Tigre, Buenos Aires</span>
         <a href="https://www.instagram.com/juanachocolates/" target="_blank" rel="noopener">Instagram @juanachocolates</a>
         <a href="https://www.instagram.com/juanablends/" target="_blank" rel="noopener">Instagram @juanablends</a>
       </div>
